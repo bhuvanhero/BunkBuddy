@@ -48,6 +48,7 @@ public class AuthController {
 
         return ResponseEntity.ok(new AuthResponse(jwt, userDetails.getUsername()));
     }
+    //login page
 
     @PostMapping("/register")
     public ResponseEntity<?> registerUser(@RequestBody RegisterRequest registerRequest) {
